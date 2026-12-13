@@ -1,3 +1,5 @@
+[🇺🇸 English version](README.en.md)
+
 # Olá, eu sou o Valtair Leandro 👋
 
 Estudante de **Engenharia da Computação** (3º semestre), de Araranguá/SC, construindo minha trajetória na tecnologia com foco em desenvolvimento web — e com uma bagagem de liderança e empreendedorismo que levo para cada projeto.
