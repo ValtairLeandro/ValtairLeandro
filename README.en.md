@@ -13,6 +13,7 @@ An opportunity in technology where I can work flexibly and remotely, with the go
 - **Web development at LEADS** — an application connecting donation points, donors, and people in need
 - **Mobile app in Java** — I led the development of an app for registering animals and preventing abandonment
 - **Game development in Lua** — programmer on a team building a voice-chat-style game
+- **Robotics at Quantum Team** — member of my university's robotics team, with 3D modeling in SolidWorks (such as a combat robot chassis)
 
 ## 🛠️ Technologies
 
@@ -23,6 +24,15 @@ An opportunity in technology where I can work flexibly and remotely, with the go
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-CC0000?style=for-the-badge&logoColor=white)
+
+## 📜 Certificates & complementary training
+
+- **Cadence** — AI & Semiconductors
+- **CHIPUS** — From Code to Silicon
+- **Microsoft** — Software Resilience
+- **ISA** — Machine Learning short course
+- **NextGen** — Cybersecurity
 
 ## 🌱 Leadership & entrepreneurship
 
