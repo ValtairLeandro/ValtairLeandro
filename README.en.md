@@ -1,8 +1,8 @@
 # Hi, I'm Valtair Leandro 👋
 
-**Computer Engineering** student (3rd semester) based in Araranguá, Santa Catarina, Brazil, building my path in technology with a focus on web development — and bringing a background in leadership and entrepreneurship to every project.
+**Computer Engineering** student (3rd semester) at **UFSC — Federal University of Santa Catarina, Araranguá campus**, Brazil, building my path in technology with a focus on web development — and bringing a background in leadership and entrepreneurship to every project.
 
-I'm currently a **scholarship member of the LEADS group** at my university, where we're building a web application to connect donation points with donors and people in need. Technology with social impact is the kind of project that drives me.
+I'm currently a **scholarship member of the LEADS group** at UFSC, where we're building a web application to connect donation points with donors and people in need. Technology with social impact is the kind of project that drives me.
 
 ## 🚀 What I'm looking for
 
@@ -13,7 +13,7 @@ An opportunity in technology where I can work flexibly and remotely, with the go
 - **Web development at LEADS** — an application connecting donation points, donors, and people in need
 - **Mobile app in Java** — I led the development of an app for registering animals and preventing abandonment
 - **Game development in Lua** — programmer on a team building a voice-chat-style game
-- **Robotics at Quantum Team** — member of my university's robotics team, with 3D modeling in SolidWorks (such as a combat robot chassis)
+- **Robotics at Quantum Team** — member of UFSC's robotics team, with 3D modeling in SolidWorks (such as a combat robot chassis)
 
 ## 🛠️ Technologies
 
