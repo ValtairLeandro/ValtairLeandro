@@ -15,6 +15,7 @@ Uma oportunidade na área de tecnologia em que eu possa trabalhar de forma vers�
 - **Desenvolvimento web no LEADS** — aplicação para conectar pontos de doação, doadores e pessoas em situação de necessidade
 - **Aplicativo mobile em Java** — liderei o desenvolvimento de um app para cadastro de animais e prevenção ao abandono
 - **Desenvolvimento de jogos em Lua** — programador em uma equipe que criava um jogo estilo chat de voz
+- **Robótica na Quantum Team** — membro do grupo de robótica da faculdade, com modelagem 3D em SolidWorks (como o chassi de um robô de combate)
 
 ## 🛠️ Tecnologias
 
@@ -25,6 +26,15 @@ Uma oportunidade na área de tecnologia em que eu possa trabalhar de forma vers�
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-CC0000?style=for-the-badge&logoColor=white)
+
+## 📜 Certificados e formações complementares
+
+- **Cadence** — IA e semicondutores
+- **CHIPUS** — Do Código ao Silício
+- **Microsoft** — Software Resilience
+- **ISA** — Minicurso de Machine Learning
+- **NextGen** — Cibersegurança
 
 ## 🌱 Liderança e empreendedorismo
 
