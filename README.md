@@ -2,9 +2,9 @@
 
 # Olá, eu sou o Valtair Leandro 👋
 
-Estudante de **Engenharia da Computação** (3º semestre), de Araranguá/SC, construindo minha trajetória na tecnologia com foco em desenvolvimento web — e com uma bagagem de liderança e empreendedorismo que levo para cada projeto.
+Estudante de **Engenharia da Computação** (3º semestre) na **UFSC — Universidade Federal de Santa Catarina, campus de Araranguá**, construindo minha trajetória na tecnologia com foco em desenvolvimento web — e com uma bagagem de liderança e empreendedorismo que levo para cada projeto.
 
-Atualmente sou **bolsista do grupo LEADS** na faculdade, onde estamos desenvolvendo uma aplicação web para conectar pontos de doação a doadores e a pessoas que precisam. Tecnologia com impacto social é o tipo de projeto que me move.
+Atualmente sou **bolsista do grupo LEADS** da UFSC, onde estamos desenvolvendo uma aplicação web para conectar pontos de doação a doadores e a pessoas que precisam. Tecnologia com impacto social é o tipo de projeto que me move.
 
 ## 🚀 O que estou buscando
 
@@ -15,7 +15,7 @@ Uma oportunidade na área de tecnologia em que eu possa trabalhar de forma vers�
 - **Desenvolvimento web no LEADS** — aplicação para conectar pontos de doação, doadores e pessoas em situação de necessidade
 - **Aplicativo mobile em Java** — liderei o desenvolvimento de um app para cadastro de animais e prevenção ao abandono
 - **Desenvolvimento de jogos em Lua** — programador em uma equipe que criava um jogo estilo chat de voz
-- **Robótica na Quantum Team** — membro do grupo de robótica da faculdade, com modelagem 3D em SolidWorks (como o chassi de um robô de combate)
+- **Robótica na Quantum Team** — membro do grupo de robótica da UFSC, com modelagem 3D em SolidWorks (como o chassi de um robô de combate)
 
 ## 🛠️ Tecnologias
 
