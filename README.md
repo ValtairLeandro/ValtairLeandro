@@ -35,6 +35,7 @@ Uma oportunidade na área de tecnologia em que eu possa trabalhar de forma vers�
 - **Microsoft** — Software Resilience
 - **ISA** — Minicurso de Machine Learning
 - **NextGen** — Cibersegurança
+- **UFSC** — Oficina de Letramento em Dados (OLDados/PyAnalytics)
 
 ## 🌱 Liderança e empreendedorismo
 
