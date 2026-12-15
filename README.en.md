@@ -33,6 +33,7 @@ An opportunity in technology where I can work flexibly and remotely, with the go
 - **Microsoft** — Software Resilience
 - **ISA** — Machine Learning short course
 - **NextGen** — Cybersecurity
+- **UFSC** — Data Literacy Workshop (OLDados/PyAnalytics)
 
 ## 🌱 Leadership & entrepreneurship
 
